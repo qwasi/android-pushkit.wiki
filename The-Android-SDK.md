@@ -1,7 +1,5 @@
 The QWASI Android SDK is an _aar_ bundle which contains a binary distribution of the QWASI Android Library.
 
-##	QWASI Android Library
-
 The QWASI Android SDK contains these main components.
 
 [`qwasi.DeviceManager;`](#qwasi.devicemanager)
