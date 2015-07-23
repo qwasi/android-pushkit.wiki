@@ -46,17 +46,13 @@ Once you are in your project’s console, make note of the Project Number. We wi
 
 8. On the next screen you will need to enter the IP Address for QWASI API Push Services
 *  **72.32.52.12** for the sandbox server
-*  **64.49.209.124,23.253.112.219,98.129.165.169,api-01.qwasi.com
-api-02.qwasi.com
-api-03.qwasi.com
-api-04.qwasi.com
-** for the production servers
+*  **64.49.209.124,23.253.112.219,98.129.165.169,162.242.134.194,162.242.134.195** for the production servers
 <br>
 ![IP Addresses](https://raw.githubusercontent.com/qwasi/ios-pushkit/docs/res/AndroidSDK/SDK_7.png)
 
 9. Copy the API Key. You will need to provide this to QWASI.
 <br>
-![API key](images/AndroidSDK/SDK_8.png)
+![API key](https://raw.githubusercontent.com/qwasi/ios-pushkit/docs/res/AndroidSDK/SDK_8.png)
 
 
 **_You are now ready to begin creating your application. In the next section we will walk you through creating your application and configuring it for Push using the QWASI Push SDK._**
