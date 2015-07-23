@@ -66,7 +66,8 @@ dependencies {
     android:value="https://developer.qwasi.com/v1"/>
 <meta-data android:name="qwasi.gcm.senderid" android:value="{184681090477}" />
 <meta-data android:name="qwasi.noteicon" android:value="ic_launcher" />
-<meta-data android:name="qwasi.customIntentClass" android:value="com.acmepush.AcmeIntentService"/>
+<meta-data android:name="qwasi.customIntentClass" 
+    android:value="com.acmepush.AcmeIntentService"/>
 <!-- The following are for LocationManager -->
 <meta-data android:name="qwasi.location.priority" android:value="102"/>
 <meta-data android:name="qwasi.location.interval" android:value="30000"/>
