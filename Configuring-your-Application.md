@@ -134,7 +134,7 @@ The `BroadcastReceiver` allows the application to be notified of incoming messag
 **_Please Note: Your project is now ready to add the code for QWASI Push_**
 
 
-###	Step 5 - Integrate the SDKy
+###	Step 5 - Integrate the SDK
 
 1. Import the QWASI features you wish to utilize.
 
