@@ -1,5 +1,5 @@
 ### Introduction to the QWASI Android Push SDK
-The QWASI Android SDK provides push messaging through Google Cloud Messaging (GCM) to Android Devices 4.1.2 and greater. There are several steps required prior to coding your application. This document will step you through those steps. It is assumed that all Google Android Developer accounts have been setup and established.  This document will guide you through setting up _Google Cloud Messaging_ for your Application through the Google Developers Console.  The [next guide](portal#doc?android-sdk-2) will help you configure your Android Studio Project.
+The QWASI Android SDK provides push messaging through Google Cloud Messaging (GCM) to Android Devices 4.1.2 and greater. There are several steps required prior to coding your application. This document will step you through those steps. It is assumed that all Google Android Developer accounts have been setup and established.  This document will guide you through setting up _Google Cloud Messaging_ for your Application through the Google Developers Console.  The [next guide](configuring-your-application) will help you configure your Android Studio Project.
 
 ###	Requirements
 
