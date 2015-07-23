@@ -4,19 +4,19 @@ The QWASI Android SDK contains these main components.
 
 [`qwasi.DeviceManager;`](#qwasi.devicemanager)
 
-[`qwasi.DeviceManager.DeviceManagerCallbacks;`](#devicemanager.devicemanagercallbacks)
+[`qwasi.DeviceManager.DeviceManagerCallbacks;`](#devicemanagerdevicemanagercallbacks)
 
 [`qwasi.push.NotificationManager;`](#notificationmanager)
 
 [`qwasi.push.Notification;`](#notification)
 
-[`qwasi.push.NotificationManager.NotificationManagerCallbacks;`](#notificatinomanager.notificationmanagercallbacks)
+[`qwasi.push.NotificationManager.NotificationManagerCallbacks;`](#notificatinomanagernotificationmanagercallbacks)
 
 [`qwasi.event.EventManager;`](#eventmanager)
 
 [`qwasi.location.LocationManager;`](#locationmanager)
 
-[`qwasi.push.LocationManager.LocationManagerCallbacks;`](#locationmanager.locationmanagercallbacks)
+[`qwasi.push.LocationManager.LocationManagerCallbacks;`](#locationmanagerlocationmanagercallbacks)
 
 [`qwasi.location.GeoFence;`](#geofence)
 
