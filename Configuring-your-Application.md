@@ -139,13 +139,13 @@ The `BroadcastReceiver` allows the application to be notified of incoming messag
 
 1.  Import the QWASI features you wish to utilize.
 
-```java
-import qwasi.DeviceManager;
-import qwasi.DeviceManagerCallbacks;
-import qwasi.event.*;
-import qwasi.location.*
-import qwasi.push.*;
-```
+    ```java
+    import qwasi.DeviceManager;
+    import qwasi.DeviceManagerCallbacks;
+    import qwasi.event.*;
+    import qwasi.location.*
+    import qwasi.push.*;
+    ```
 
 2.  Implement the callback methods for each of the features you will be utilizing in your `MainActivity` class.
 
