@@ -5,5 +5,5 @@ The following documents are intended to get a developer started using the QWASI 
 Please read the brief **[overview](overview)** of the QWASI Android SDK and concepts they are built upon.
 
 *  **[Getting Started Guide](getting-started)** : This document walks you through creating and configuring your Android App in the Google Developer Portal.
-*  **[Configuring your Application](portal#doc?android-sdk-2)** : This document walks you through configuring your Android Application to use the <span class="brand"></span> SDK.
+*  **[Configuring your Application](configuring-your-application)** : This document walks you through configuring your Android Application to use the <span class="brand"></span> SDK.
 *  **[The <span class="brand"></span> AAR Bundle](portal#doc?android-sdk-3)** : This document gives a high level description of the <em><span class="brand"></span> SDK</em> and usage of the SDK.
