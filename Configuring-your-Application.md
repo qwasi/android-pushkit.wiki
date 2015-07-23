@@ -149,13 +149,13 @@ The `BroadcastReceiver` allows the application to be notified of incoming messag
 
 2.  Implement the callback methods for each of the features you will be utilizing in your `MainActivity` class.
 
-```java
-public class MainActivity extends Activity implements
-    DeviceManagerCallbacks,
+    ```java
+    public class MainActivity extends Activity implements
+        DeviceManagerCallbacks,
 	NotificationManagerCallbacks,
 	EventManagerCallbacks,
 	LocationManagerCallbacks {
-```
+    ```
 
 3.  Set the User Token for the device.
 
@@ -163,102 +163,102 @@ public class MainActivity extends Activity implements
 
 	A typical place to add the userToken is in the main Activity `onCreate` method.  In this case the Activity class references the global `DeviceManager` singleton, and sets the user token.  As mentioned earlier, this can also be made after a user has logged in or registered with the application if desired.  The `this` parameter set would be a class that implements `Context` and contains all the callback functions.
 
-```java
-@Override
-protected void onCreate(Bundle savedInstanceState) {
-    super.onCreate(savedInstanceState);
-    // Setup the device for Push
-    DeviceManager deviceManager = DeviceManager.getShared(this);
-    // We don't want to re-register the device if the activity is created again
-    if (savedInstanceState == null) {
-        // Register our device with a user token
-        deviceManager.registerDevice("+12223334444", this);
-        // Check for a startup notification
-        Notification startupNote = getIntent().
+    ```java
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        // Setup the device for Push
+        DeviceManager deviceManager = DeviceManager.getShared(this);
+        // We don't want to re-register the device if the activity is created again
+        if (savedInstanceState == null) {
+            // Register our device with a user token
+            deviceManager.registerDevice("+12223334444", this);
+            // Check for a startup notification
+            Notification startupNote = getIntent().
 			getParcelableExtra(IntentService.STARTUP_NOTIFICATION);
-        if (startupNote != null) {
-            // display the notification
-            onPushNotification(NotificationManager.getShared(this), startupNote);
+            if (startupNote != null) {
+               // display the notification
+               onPushNotification(NotificationManager.getShared(this), startupNote);
+            }
         }
     }
-}
-```
+    ```
 
 
 4. After device registration occurs, you should start up the other services.  Below is the complete list of methods you can implement for all the services
 
-```java
-/* DeviceManager Callbacks.  The first one here activates the other services, NotificationManager, EventManager and LocationManager */
-@Override
-public void onDeviceRegisterSuccess() {
-    // Device is ready, register for services
-    DeviceManager dm = DeviceManager.getShared(this);
-    dm.getNotificationManager().registerForPushNotifications(this);
-    dm.getEventManager().registerForEventServices(this);
-    dm.getLocationManager().registerForLocationServices(this);
-}
-public void onDeviceRegisterError(Exception e) { }
+    ```java
+    /* DeviceManager Callbacks.  The first one here activates the other services, NotificationManager, EventManager and LocationManager */
+    @Override
+    public void onDeviceRegisterSuccess() {
+       // Device is ready, register for services
+        DeviceManager dm = DeviceManager.getShared(this);
+        dm.getNotificationManager().registerForPushNotifications(this);
+        dm.getEventManager().registerForEventServices(this);
+        dm.getLocationManager().registerForLocationServices(this);
+    }
+    public void onDeviceRegisterError(Exception e) { }
 
-public void onDeviceUnregisterSuccess() { }
+    public void onDeviceUnregisterSuccess() { }
 
-public void onDeviceUnregisterError(Exception e) { }
+    public void onDeviceUnregisterError(Exception e) { }
 
-public void onPushRegistrationSuccess() {
-    // poll for any messages we missed notifications for
+    public void onPushRegistrationSuccess() {
+        // poll for any messages we missed notifications for
 	NotificationManager.getShared(this).pollForMessages();
-}
+    }
 
-/* Notification Manager Callbacks */
-public void onPushRegistrationError(Exception e) { }
+    /* Notification Manager Callbacks */
+    public void onPushRegistrationError(Exception e) { }
 
-public void onPushUnregistrationSuccess() { }
+    public void onPushUnregistrationSuccess() { }
 
-public void onPushUnregistrationError(Exception e) { }
+    public void onPushUnregistrationError(Exception e) { }
 
-public void onPushNotification(final Notification note) {  }
+    public void onPushNotification(final Notification note) {  }
 
-/* EventManager Callbacks */
-public void onEventRegistrationSuccess() { }
+    /* EventManager Callbacks */
+    public void onEventRegistrationSuccess() { }
 
-public void onEventRegistrationError(Exception e) { }
+    public void onEventRegistrationError(Exception e) { }
 
-public void onEventUnregistrationSuccess() { }
+    public void onEventUnregistrationSuccess() { }
 
-public void onEventUnregistrationError(Exception e) { }
+    public void onEventUnregistrationError(Exception e) { }
 
-public void onPostEventSuccess(String event) { }
+    public void onPostEventSuccess(String event) { }
 
-public void onPostEventError(String event, Exception e) { }
+    public void onPostEventError(String event, Exception e) { }
 
-/* LocationManager Callbacks */
-public void onLocationRegistrationSuccess() { }
+    /* LocationManager Callbacks */
+    public void onLocationRegistrationSuccess() { }
 
-public void onLocationRegistrationError(Exception e) { }
+    public void onLocationRegistrationError(Exception e) { }
 
-public void onLocationUnregistrationSuccess() { }
+    public void onLocationUnregistrationSuccess() { }
 
-public void onLocationUnregistrationError(Exception e) {  }
+    public void onLocationUnregistrationError(Exception e) {  }
 
-public void onLocationServicesDisconnection() {  }
+    public void onLocationServicesDisconnection() {  }
 
-public void onLocationUpdate(final Location location) {  }
+    public void onLocationUpdate(final Location location) {  }
 
-public void onLocationEnter(final GeoFence geoFence) {  }
+    public void onLocationEnter(final GeoFence geoFence) {  }
 
-public void onLocationExit(final GeoFence geoFence) {  }
-```
+    public void onLocationExit(final GeoFence geoFence) {  }
+    ```
 
 6.	Posting Event Notifications
 
 	If you would like to send application usage or notifications back to your systems, or to your QWASI AIM Account, we suggest using the built in Event Notification Service. Events can be anything you dream up. To post an event, the `EventManager.postEvent` method must be called.  Its important to note, events can only be posted *AFTER* the `EventManager.onEventRegistrationSuccess` call.
 
-```java
-JSONObject data = new JSONObject();
+    ```java
+    JSONObject data = new JSONObject();
 
-try {
-    data.put("Bar", "100");
-} catch (JSONException e) {
-}
+    try {
+        data.put("Bar", "100");
+    } catch (JSONException e) {
+    }
 
-EventManager.getShared(this).postEvent("foo.bar", data);
-```
+    EventManager.getShared(this).postEvent("foo.bar", data);
+    ```
