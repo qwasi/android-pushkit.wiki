@@ -20,35 +20,39 @@ In order to deliver GCM messages you must have a valid Android project and API k
 
 1.  To start your project click _Create Project_
 <br>
-![Login Screen](images/AndroidSDK/SDK_1.png)
+![Login Screen](https://raw.githubusercontent.com/qwasi/ios-pushkit/docs/res/AndroidSDK/SDK_1.png)
 
 2. Select an appropriate name and project ID for your project
 <br>
-![Name](images/AndroidSDK/SDK_2.png)
+![Name](https://raw.githubusercontent.com/qwasi/ios-pushkit/docs/res/AndroidSDK/SDK_2.png)
 
 3. After clicking _Create_ you may need to refresh the browser window. Then click on your project title.
 Once you are in your project’s console, make note of the Project Number. We will need this later, as you will need to provide this to QWASI as your Android Sender ID.
-<br>![ProjectNum](images/AndroidSDK/SDK_3.png)
+<br>![ProjectNum](https://raw.githubusercontent.com/qwasi/ios-pushkit/docs/res/AndroidSDK/SDK_3.png)
 
 4. On the left side menu click _APIs & auth_ and then _APIs_. Locate _Google Cloud Messaging for Android_ and click the _Off_ button on the far right to enable GCM.
 <br>
-![GCM Enable](images/AndroidSDK/SDK_4.png)
+![GCM Enable](https://raw.githubusercontent.com/qwasi/ios-pushkit/docs/res/AndroidSDK/SDK_4.png)
 
 5. Now that GCM for Android is enabled, we need to create a GCM API Key, click _Credentials_ on the left, below _APIs & auth_.
 
 6. On the next screen, click the red _Create New Key_ button under _Public API access_.
 <br>
-![Create New Key](images/AndroidSDK/SDK_5.png)
+![Create New Key](https://raw.githubusercontent.com/qwasi/ios-pushkit/docs/res/AndroidSDK/SDK_5.png)
 
 7. Select _Server key_
 <br>
-![New Server Key](images/AndroidSDK/SDK_6.png)
+![New Server Key](https://raw.githubusercontent.com/qwasi/ios-pushkit/docs/res/AndroidSDK/SDK_6.png)
 
 8. On the next screen you will need to enter the IP Address for QWASI API Push Services
 *  **72.32.52.12** for the sandbox server
-*  **64.49.209.124,23.253.112.219,98.129.165.169** for the production servers
+*  **64.49.209.124,23.253.112.219,98.129.165.169,api-01.qwasi.com
+api-02.qwasi.com
+api-03.qwasi.com
+api-04.qwasi.com
+** for the production servers
 <br>
-![IP Addresses](images/AndroidSDK/SDK_7.png)
+![IP Addresses](https://raw.githubusercontent.com/qwasi/ios-pushkit/docs/res/AndroidSDK/SDK_7.png)
 
 9. Copy the API Key. You will need to provide this to QWASI.
 <br>
