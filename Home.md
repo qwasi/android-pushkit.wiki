@@ -1,4 +1,4 @@
-> The **android-pushkit** is our legacy SDK.  It will continue to be supported, but we strongly suggest moving to our [Open Source Library](https://github.com/qwasi/android-library).
+> The **android-pushkit** is our legacy SDK.  It will continue to be supported, but we strongly suggest moving to our [Open Source Library](https://github.com/qwasi/android-sdk).
 
 The following documents are intended to get a developer started using the QWASI Android SDK for building sophisticated event based engagements that utilize Push, Location, Analytics and Events.
 
