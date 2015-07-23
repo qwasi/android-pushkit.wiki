@@ -137,7 +137,7 @@ The `BroadcastReceiver` allows the application to be notified of incoming messag
 
 ###	Step 5 - Integrate the SDK
 
-1. Import the QWASI features you wish to utilize.
+1.  Import the QWASI features you wish to utilize.
 
 ```java
 import qwasi.DeviceManager;
@@ -147,7 +147,7 @@ import qwasi.location.*
 import qwasi.push.*;
 ```
 
-2. Implement the callback methods for each of the features you will be utilizing in your `MainActivity` class.
+2.  Implement the callback methods for each of the features you will be utilizing in your `MainActivity` class.
 
 ```java
 public class MainActivity extends Activity implements
@@ -157,7 +157,7 @@ public class MainActivity extends Activity implements
 	LocationManagerCallbacks {
 ```
 
-3. Set the User Token for the device.
+3.  Set the User Token for the device.
 
 	To identify device with QWASI Push you must set the user token of the device. The user token allows QWASI to associate your application installation with a user in the QWASI System.  For instance, if you wish to have a login or registration for your application based off the mobile phone number of the user, after they have logged into your app, you would set that value.
 
